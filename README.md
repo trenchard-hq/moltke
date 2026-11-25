@@ -1,3 +1,2 @@
-# moltke
-
-## Resilient Edge Orchestration & Situational Awareness
+# Moltke
+Resilient Edge Orchestration & Situational Awareness
